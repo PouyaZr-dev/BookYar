@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn Variable", ui-sans-serif, system-ui, sans-serif;
+
+  /* سبز جنگلی (برند) */
+  --color-brand-50: #eef6f2;
+  --color-brand-100: #d6eadf;
+  --color-brand-200: #aed5c0;
+  --color-brand-300: #80b89f;
+  --color-brand-400: #4e967a;
+  --color-brand-500: #2f7a61;
+  --color-brand-600: #256b54;
+  --color-brand-700: #1f5f4a;
+  --color-brand-800: #184a3a;
+  --color-brand-900: #12382c;
+
+  /* طلایی (تأکید) */
+  --color-gold-300: #e6c875;
+  --color-gold-400: #d9b25a;
+  --color-gold-500: #c99a2e;
+  --color-gold-600: #a87e21;
+
+  /* سطوح و متن */
+  --color-paper: #fbf8f1;
+  --color-paper-2: #f3eee2;
+  --color-ink: #1c2b26;
+  --color-muted: #5c6b65;
+  --color-line: #e3ddce;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+  body {
+    font-family: var(--font-sans);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--color-brand-600);
+    outline-offset: 2px;
+  }
+}
